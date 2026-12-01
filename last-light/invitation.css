@@ -1,0 +1,24 @@
+:root { color-scheme: dark; font: 16px/1.55 system-ui, sans-serif; background: #121923; color: #f5ead8; }
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; }
+#invitation { min-height: 100vh; min-height: 100dvh; position: relative; z-index: 2; display: grid; place-items: center; padding: max(1.4rem, env(safe-area-inset-top)) max(1.3rem, env(safe-area-inset-right)) max(1.4rem, env(safe-area-inset-bottom)) max(1.3rem, env(safe-area-inset-left)); background: radial-gradient(ellipse at 46% 30%, #313446 0, #19222e 48%, #121923 84%); }
+.invitation-letter { width: min(100%, 29rem); padding: clamp(1.15rem, 5vw, 2.55rem); border-top: 1px solid #d5a8738c; }
+.invitation-mark { color: #eac596; width: 3.15rem; height: 3.15rem; display: block; margin-bottom: .45rem; }
+h1 { margin: 0; font: 500 clamp(2.95rem, 9vw, 5rem)/1.06 Georgia, serif; letter-spacing: -.055em; }
+.invitation-tagline { margin: .55rem 0 1.3rem; color: #ecbf91; font: italic 500 1.35rem/1.2 Georgia, serif; }
+.invitation-copy { color: #dfd3c7; max-width: 25rem; margin: 0 0 1.3rem; }
+#unlock-form { display: grid; gap: .55rem; }
+label { font-size: .94rem; font-weight: 650; }
+input, button { font: inherit; min-height: 2.8rem; padding: .55rem .84rem; border-radius: .26rem; }
+input { width: 100%; border: 1px solid #bba182; background: #181e28; color: #fff3e2; }
+button { border: 1px solid #e5bc86; color: #241e22; background: #efc284; cursor: pointer; font-weight: 700; }
+button:hover:not(:disabled) { background: #ffd499; }
+button:disabled { opacity: .62; cursor: wait; }
+:focus-visible { outline: 2px solid #f0c08c; outline-offset: 3px; }
+#status { min-height: 1.55em; margin: .78rem 0 0; color: #eccaa6; }
+#play { position: fixed; inset: 0; display: flex; flex-direction: column; background: #171620; }
+.play-bar { flex: 0 0 auto; display: flex; justify-content: space-between; align-items: center; gap: .5rem; padding: calc(.2rem + env(safe-area-inset-top)) calc(.58rem + env(safe-area-inset-right)) .2rem calc(.58rem + env(safe-area-inset-left)); background: #171923; border-bottom: 1px solid #bc947958; }
+.play-bar strong { font: 600 1.02rem/1.2 Georgia, serif; color: #e4bf93; }
+.play-bar button { color: #f1deca; background: #242230; border-color: #bda3828c; min-height: 2.75rem; }
+#game-frame { flex: 1 1 0; min-height: 0; width: 100%; border: 0; display: block; }
